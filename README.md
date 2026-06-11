@@ -44,7 +44,7 @@ class FaruheAisha:
 
 ## 🔥 当前专注 / Now
 
-> 🤖 &nbsp;构建 **[awesome-claude-prompts](#)** — 专为 Claude 设计的提示词工程库  
+> 🤖 &nbsp;构建 **[awesome-claude-prompts](https://github.com/faruheaisha/awesome-claude-prompts)** — 专为 Claude 设计的提示词工程库  
 > 📖 &nbsp;每周解读 **Anthropic 最新动态**，中文世界第一时间  
 > 🛠️ &nbsp;实战 **Claude API + MCP** 开发，边做边输出  
 > 🎯 &nbsp;2025 目标：成为中文 Claude 社区最权威的声音
@@ -57,7 +57,7 @@ class FaruheAisha:
 
 | 🧰 项目 | 💬 描述 | ⭐ |
 |:--------|:--------|:---|
-| [**awesome-claude-prompts**](#) | 专为 Claude 优化的 Prompt 库，覆盖 API/代码/写作/分析 | ![](https://img.shields.io/github/stars/faruheaisha/awesome-claude-prompts?style=flat-square&color=CC785C) |
+| [**awesome-claude-prompts**](https://github.com/faruheaisha/awesome-claude-prompts) | 专为 Claude 优化的 Prompt 库，覆盖 API/代码/写作/分析 | ![](https://img.shields.io/github/stars/faruheaisha/awesome-claude-prompts?style=flat-square&color=CC785C) |
 | [**claude-cookbook-zh**](#) | Claude API 中文实战食谱（Jupyter Notebook） | ![](https://img.shields.io/github/stars/faruheaisha/claude-cookbook-zh?style=flat-square&color=CC785C) |
 | [**claude-tools-weekly**](#) | 每周：Claude 新功能 + Anthropic 动态 + 实测报告 | ![](https://img.shields.io/github/stars/faruheaisha/claude-tools-weekly?style=flat-square&color=CC785C) |
 
